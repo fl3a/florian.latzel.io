@@ -56,7 +56,7 @@ gem "ffi", "~> 1.16.3"
 gem "rexml", "~> 3.4", ">= 3.4.2"
 
 # Addressable has a Regular Expression Denial of Service in Addressable templates (>= 2.3.0, < 2.9.0) 
-gem "addressable", "~> 2.9"
+gem "addressable", "~> 2.10"
 
 # Fix: 
 # /home/florian/.local/share/gem/ruby/3.3.0/gems/safe_yaml-1.0.5/lib/safe_yaml/load.rb:22: 
